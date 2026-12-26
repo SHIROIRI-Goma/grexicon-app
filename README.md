@@ -1,5 +1,4 @@
-# grexicon 0.1.2（Windows版）
-
+# grexicon
 grexicon は、英語学習ノートのためのプレーンテキストエディタです。ノートはお使いのパソコンの中だけに保存され、外部へは送られません。
 
 [機能紹介](FEATURES.md) / [Features (English)](FEATURES.en.md)
