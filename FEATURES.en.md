@@ -22,19 +22,27 @@ Parts of speech and phrasal verbs are estimated automatically and can be wrong.
 
 Set `dic` to `hover` and point at a word to see its meaning. Drag the box to keep it as a sticky note.
 
-![Look up a word and pin it](images/dictionary.gif)
+![Looking up a word, its examples, and Japanese-to-English phrases](images/dictionary.gif)
 
-The built-in dictionary is a simple one. **We strongly recommend importing dictionary data:** far more words can be looked up, and the dictionary becomes much more useful. These text datasets (sold separately, in Japanese stores) work:
+The built-in dictionary is a simple one. **We strongly recommend importing dictionary data.** These text datasets (sold separately, in Japanese stores) work:
 
-| Lookup | Data |
+| Use | Data |
 | --- | --- |
 | English to Japanese | [Eijiro](https://booth.pm/ja/items/777563) |
 | Japanese to English | [Waeijiro](https://booth.pm/ja/items/2066537) |
 | Abbreviations | [Ryakugoro](https://booth.pm/ja/items/1547490) |
+| Example sentences | [Reijiro](https://booth.pm/ja/items/2092290) |
 
-Unzip, then import the `.TXT` file with `Import Eijiro text` in Preferences. You can use several at once.
+Unzip, then import the `.TXT` file with `Import Eijiro text` in Preferences. The files are large, so importing can take a few minutes.
 
-Example sentences are planned for a future update. If you want them to strengthen the dictionary, we recommend [Reijiro](https://booth.pm/ja/items/2092290) (sold separately). The current version does not show its examples even if imported, so you can wait until support arrives before buying.
+With imported data, the panel shows:
+
+- **English to Japanese:** pronunciation, word level and meanings by part of speech. Press `例` beside a meaning to open its examples from Eijiro, where it has any.
+- **With Reijiro too:** dots mark the meanings likely to fit your sentence, and the `例文` tab shows the word in use.
+- **Japanese to English:** English candidates with usage notes, and common phrases (such as 対策を講じる). Examples appear if Reijiro is imported.
+- **Abbreviations:** full names written in your note, and matches in the same letter case, come first.
+
+`すべて表示` shows everything else. The dots and the order are automatic guesses and can be wrong.
 
 ## Read a PDF
 
