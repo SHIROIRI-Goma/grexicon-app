@@ -6,6 +6,14 @@
 #demobar>*{display:flex;align-items:center;min-height:32px;padding:0 12px;border:1px solid var(--guide);border-radius:16px;background:var(--bg);color:var(--fg);font:inherit;text-decoration:none;cursor:pointer}
 #demobar>[hidden]{display:none}
 body:has(#wake:not([hidden])) #demobar{display:none}
+/* the buttons get a row of their own where they sit in the middle, so no text runs under them */
+@media (max-width: 899px){main{margin-top:40px}}
+/* a phone: the word classes on one close line, and an open index has the screen to itself */
+@media (max-width: 699px), (pointer: coarse){
+#legend{gap:0 10px;padding:0 4px 4px;font-size:12px}
+body:has(:is(aside#side,aside#back):not([hidden])) :is(#legend,footer,#count){display:none!important}
+}
+@media (max-width: 899px){body:has(:is(aside#side,aside#back):not([hidden])) #demobar{display:none}}
 #prefs h2+h3,#prefs h2+h3+.group{display:none}
 body:has(nav#tools.open) :is(#demobar,#tip){display:none!important}
 @media (max-width: 899px){#demobar{left:50%;right:auto;width:max-content;transform:translateX(-50%);top:56px;bottom:auto;white-space:nowrap}}
