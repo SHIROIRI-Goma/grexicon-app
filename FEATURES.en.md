@@ -20,9 +20,9 @@ Parts of speech and phrasal verbs are estimated automatically and can be wrong.
 
 ## Dictionary
 
-Set `dic` to `hover` and point at a word to see its meaning. Drag the box to keep it as a sticky note.
+Turn on `hover` in the right-hand menu (no strikethrough) and point at a word to see its meaning. Drag the box to keep it as a sticky note.
 
-![Looking up a word, its examples, and Japanese-to-English phrases](images/dictionary.gif)
+![Looking up a word, saving a meaning, and pinning a Japanese-to-English panel](images/dictionary.gif)
 
 The built-in dictionary is a simple one. **We strongly recommend importing dictionary data.** These text datasets (sold separately, in Japanese stores) work:
 
@@ -43,6 +43,22 @@ With imported data, the panel shows:
 - **Abbreviations:** full names written in your note, and matches in the same letter case, come first.
 
 `すべて表示` shows everything else. The dots and the order are automatic guesses and can be wrong.
+
+### Word notes
+
+Press a meaning in the dictionary panel to save it. In the Japanese-to-English panel, press an English candidate or phrase. Saved lines are marked `✓ 保存済` (saved).
+
+Notes are made in the `Words` folder, one a month for each direction (`2027-01 EN`, `2027-01 JA`). The answer is hidden, and the sentence you were pointing at goes below it. Saving the same word again adds the new meaning and sentence.
+
+![A saved word note, with one answer shown and one hidden](images/words.png)
+
+### Look up by typing
+
+`lookup` in the right-hand menu searches the dictionary for the English or Japanese you type, listing words that begin with it. `open beside` keeps the entry next to your note while you write.
+
+![Typing a word and opening it beside the note](images/lookup.gif)
+
+`open beside` needs a wide window. Words saved from here have no sentence.
 
 ## Read a PDF
 
